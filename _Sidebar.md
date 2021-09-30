@@ -1,6 +1,3 @@
-**Wiki**
-* [Home](https://github.com/AlinO04ka/EPAM/wiki)
-
 # _**LABS**_
 
 
